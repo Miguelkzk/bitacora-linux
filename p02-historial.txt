@@ -1,0 +1,4 @@
+   85  ls /noexiste > salida.txt 2> error.txt 
+   87  sysadmin@srv1:/srv/caso-fds$   history | grep -E '>>?' > ~/p02-historial.txt
+   88  history | grep -E '>>?' > ~/p02-historial.txt
+   90  history | grep ">"
